@@ -1,0 +1,9 @@
+.DS_Store
+.venv/
+__pycache__/
+data/
+firmware/.pio/
+*-backups/
+*.kicad_prl
+fp-info-cache
+~*.lck
