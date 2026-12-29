@@ -1,10 +1,10 @@
 # Arduino Telemetry Shield
 
-My first PCB, sensor, and Arduino project: a custom shield for the Arduino Uno R3 that measures light, temperature, and humidity, turns on an LED when it gets dark, and logs the readings to a computer.
+My first PCB, sensor, and Arduino project: a custom shield for the Arduino Uno R3 that measures light, temperature, and humidity, turns on an LED when it gets dark, and logs the readings to a computer. 
 
 The board was designed in KiCad, hand soldered, and tested with a multimeter before being powered.
 
-<!-- Add a photo of the shield mounted on the Uno: ![Assembled shield](hardware/photo.jpg) -->
+![Assembled shield mounted on an Arduino Uno](hardware/photos/assembled.jpg)
 
 ## Sample data
 
@@ -13,6 +13,13 @@ The board was designed in KiCad, hand soldered, and tested with a multimeter bef
 The shaded area shows when the LED was on. Partly uncovering the sensor raised the light reading to about 360, but the LED stayed on because it only turns off above 500.
 
 ## Hardware
+
+<p>
+  <img src="hardware/photos/board-top.jpg" width="48%" alt="Top of the soldered shield">
+  <img src="hardware/photos/bare-board.jpg" width="48%" alt="Bare board, silkscreen side">
+</p>
+
+*Left: soldered shield from the top. Right: bare board showing the silkscreen side, which faces down once assembled.*
 
 | Part | Ref | Connects to |
 |---|---|---|
