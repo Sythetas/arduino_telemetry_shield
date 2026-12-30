@@ -8,9 +8,9 @@ The board was designed in KiCad, hand soldered, and tested with a multimeter bef
 
 ## Sample data
 
-![Light, temperature, and humidity readings](plots/telemetry_20261224_154122.png)
+![Light, temperature, and humidity readings](plots/telemetry_20261229_184514.png)
 
-The shaded area shows when the LED was on. Partly uncovering the sensor raised the light reading to about 360, but the LED stayed on because it only turns off above 500.
+The shaded area shows when the LED was on. Covering the sensor turned it on, and uncovering the sensor turned it off again.
 
 ## Hardware
 
@@ -33,7 +33,7 @@ J1 pin order: pin 1 (square pad) is GND, pin 2 is +5V, pin 3 is data. DHT11 modu
 
 The KiCad files are in [`hardware/`](hardware), and the Gerber and drill files are in [`hardware/Outputs/`](hardware/Outputs).
 
-<!-- Add a schematic export: [Schematic (PDF)](hardware/schematic.pdf) -->
+[Schematic (PDF)](hardware/schematic.pdf)
 
 ### Assembly notes
 
@@ -71,4 +71,15 @@ python3 python/plot_data.py   # charts the newest log
 
 Logs are saved in `data/` and charts in `plots/`.
 
-<!-- Add "What I learned" or "Next revision" here, in your own words. -->
+
+## What I learned
+
+This project taught me the basics of circuits, PCB design and programming hardware.
+
+- **Circuits:** how breadboards, resistors, LEDs, sensors, voltage and ground work
+- **PCB design:** going from a schematic to a board layout in KiCad, then ordering it
+- **Assembly:** soldering
+- **Software:** C++ to run the sensors on the Arduino, Python to log and plot the data
+- **Tools:** VS Code, Git and GitHub
+
+One problem that I ran into was learning how to solder. Previously I had basically no experience with it which meant that I had to learn it all by asking my school's electronics teacher for a short lesson on soldering. At home, I used online tutorials to troubleshoot and figure out effective strategies for soldering dense pin layouts. To combat any soldering mistakes, I also learned how to use a multimeter to check for short circuits.  
